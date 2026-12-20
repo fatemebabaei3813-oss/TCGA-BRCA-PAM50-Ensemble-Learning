@@ -33,6 +33,7 @@ The model correctly classified 147 of 169 held-out samples.
 ## Repository Structure
 - `notebooks/` — Jupyter notebook
 - `reports/` — Final research report
+-   [Read the final research report (PDF)](reports/TCGA_BRCA_PAM50_Complete_Report.pdf)
 - `results/` — Evaluation metrics
 - `figures/` — Result visualizations
 
