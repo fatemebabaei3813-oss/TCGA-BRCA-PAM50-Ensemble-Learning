@@ -1,2 +1,2 @@
-Model,Accuracy,Precision_Macro,Recall_Macro,F1_Macro,Balanced_Accuracy,ROC_AUC_OVR
-Optimized SVM,0.869822,0.904634,0.773773,0.812183,0.773773,0.979497
+Model,Accuracy,Precision_Macro,Recall_Macro,F1_Macro,Balanced_Accuracy,ROC_AUC_OVR,Correct_Predictions,Total_Test_Samples
+Optimized SVM,0.8698224852071006,0.9046342737722048,0.7737728937728937,0.8121834121167899,0.7737728937728937,0.9794966464920934,147,169

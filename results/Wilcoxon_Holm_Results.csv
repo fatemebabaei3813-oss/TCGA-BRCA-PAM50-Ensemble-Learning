@@ -1,0 +1,11 @@
+Model 1,Model 2,Wilcoxon Statistic,P-value,Adjusted P-value,Significant
+Stacking,SVM,6.0,0.8125,0.9375,False
+Stacking,Random Forest,1.0,0.125,0.75,False
+Stacking,Gradient Boosting,0.0,0.0625,0.625,False
+Stacking,Bagging,0.0,0.0625,0.625,False
+SVM,Random Forest,1.0,0.125,0.75,False
+SVM,Gradient Boosting,0.0,0.0625,0.625,False
+SVM,Bagging,0.0,0.0625,0.625,False
+Random Forest,Gradient Boosting,1.0,0.125,0.75,False
+Random Forest,Bagging,3.0,0.3125,0.9375,False
+Gradient Boosting,Bagging,3.0,0.3125,0.9375,False
